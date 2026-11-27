@@ -9,8 +9,9 @@ build/
 venv/
 .venv/
 
-# Data (too large for git — download separately)
-data/
+# Data (too large for git — download separately).
+# Anchored to the repo root so it doesn't also swallow the src/data/ package.
+/data/
 
 # Model weights (too large for git)
 outputs/models/*.keras
